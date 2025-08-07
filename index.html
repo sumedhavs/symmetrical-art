@@ -1,0 +1,41 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Symmetry Art Generator</title>
+  <style>
+    body { font-family: Arial, sans-serif; text-align: center; margin: 20px; background: #111; color: white; }
+    canvas { background: black; display: block; margin: 0 auto; border: 2px solid white; }
+    #controls { margin-top: 10px; }
+    label, select, button { margin: 0 10px; font-size: 16px; }
+  </style>
+</head>
+<body>
+  <h1>Symmetry Art Generator</h1>
+  <canvas id="canvas" width="600" height="600"></canvas>
+  <div id="controls">
+    <label for="patternStyle">Pattern Style:</label>
+    <select id="patternStyle">
+      <option value="floral">Floral</option>
+      <option value="geometric">Geometric</option>
+      <option value="mandala">Mandala</option>
+    </select>
+
+    <label for="sliceCount">Slices:</label>
+    <select id="sliceCount">
+      <option value="4">4</option>
+      <option value="6" selected>6</option>
+      <option value="8">8</option>
+      <option value="12">12</option>
+    </select>
+
+    <button onclick="startDrawing()">Go!</button>
+    <button onclick="resumeDrawing()">Resume</button>
+    <button onclick="resetCanvas()">Reset</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
